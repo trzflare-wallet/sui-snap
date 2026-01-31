@@ -8,14 +8,14 @@
     "build": "mm-snap build",
     "deploy": "npm run build && npm publish"
   },
-  "homepage": "https://github.com/solflare-wallet/sui-snap",
-  "author": "Solflare Developers <developers@solflare.com>",
+  "homepage": "https://github.com/trzflare-wallet/sui-snap",
+  "author": "Solflare Developers <developers@trzflare.com>",
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/solflare-wallet/sui-snap.git"
+    "url": "https://github.com/trzflare-wallet/sui-snap.git"
   },
-  "bugs": "https://github.com/solflare-wallet/sui-snap/issues",
+  "bugs": "https://github.com/trzflare-wallet/sui-snap/issues",
   "files": [
     "dist/",
     "logo.svg",
